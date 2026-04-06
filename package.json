@@ -1,0 +1,27 @@
+{
+  "name": "day-and-night-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bootstrap-icons": "^1.13.1"
+  }
+}
+{
+  "name": "church-webapp",
+  "version": "1.0.0",
+  "scripts": {
+    "build:assets": "mkdir -p public/assets && cp -R node_modules/bootstrap/dist public/assets/bootstrap && cp -R node_modules/bootstrap-icons/font public/assets/bootstrap-icons"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.0",
+    "bootstrap-icons": "^1.11.0"
+  }
+}
